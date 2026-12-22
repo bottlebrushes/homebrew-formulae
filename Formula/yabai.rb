@@ -1,9 +1,9 @@
 class Yabai < Formula
   desc "Tiling window manager for macOS (bottlebrushes fork with macOS 27 fixes)"
   homepage "https://github.com/bottlebrushes/yabai"
-  url "https://github.com/bottlebrushes/yabai/releases/download/v7.1.25-bb.2/yabai-v7.1.25-bb.2.tar.gz"
-  version "7.1.25-bb.2"
-  sha256 "76c21cc2e2609a501e469456c5f048a44dfe54611dc9521df7848489ac4d6a0a"
+  url "https://github.com/bottlebrushes/yabai/releases/download/v7.1.25-bb.3/yabai-v7.1.25-bb.3.tar.gz"
+  version "7.1.25-bb.3"
+  sha256 "a3da45605d42b5eccf6b17d72deff37aeefdcd3ad1ccfc3c843022d87efec47a"
   head "https://github.com/bottlebrushes/yabai.git", branch: "master"
 
   depends_on macos: :big_sur
